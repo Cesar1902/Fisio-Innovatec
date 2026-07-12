@@ -7,7 +7,7 @@
     "icon": "./assets/images/icon.png",
     "scheme": "myapp",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
+    "newArchEnabled": false,
     "ios": {
       "supportsTablet": true
     },
@@ -30,6 +30,13 @@
         "projectId": "4e05ee50-64f8-4556-8a87-7d022442d345"
       }
     },
-    "owner": "taxtesboys"
+    "owner": "taxtesboys",
+    "android": {
+      "package": "com.FisioVital.Innova",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    }
   }
 }
